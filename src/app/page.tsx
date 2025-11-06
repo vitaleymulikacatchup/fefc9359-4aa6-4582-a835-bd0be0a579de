@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
@@ -11,32 +11,31 @@ import PricingCardOne from '@/components/sections/pricing/PricingCardOne';
 import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FooterBase from '@/components/sections/footer/FooterBase';
-import { Coffee, Home } from "lucide-react";
+import { Coffee } from "lucide-react";
 
-export default function Home() {
+export default function Page() {
   return (
     <ThemeProvider
       defaultButtonVariant="text-stagger"
       defaultTextAnimation="entrance-slide"
       borderRadius="rounded"
-      contentWidth={undefined}
-      sizing={undefined}
-      background={undefined}
-      cardStyle={undefined}
-      primaryButtonStyle={undefined}
-      secondaryButtonStyle={undefined}
+      contentWidth="medium"
+      sizing="medium"
+      background="circleGradient"
+      cardStyle="glass-elevated"
+      primaryButtonStyle="gradient"
+      secondaryButtonStyle="glass"
       showBlurBottom={false}
     >
       <div id="nav" data-section="nav">
         <NavbarLayoutFloatingInline
           navItems={[
-            { name: "Home", id: "home" },
+            { name: "Home", id: "hero" },
             { name: "About", id: "about" },
-            { name: "Products", id: "products" },
+            { name: "Products", id: "product" },
             { name: "Contact", id: "contact" }
           ]}
-          logoSrc="path/to/logo.png"
-          logoAlt="Coffee Shop Logo"
+          logoSrc="/images/logo.svg"
           brandName="Your Coffee Shop"
           button={{
             text: "Order Now",
@@ -72,10 +71,11 @@ export default function Home() {
             {
               title: "Community Focused",
               description: "Supporting local farmers and communities.",
-              icon: Home
+              icon: Coffee
             }
           ]}
           imageSrc="https://images.pexels.com/photos/6166751/pexels-photo-6166751.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+          imageAlt="A hand pouring milk to create latte art in a coffee cup, top view."
           imagePosition="right"
         />
       </div>
@@ -87,12 +87,14 @@ export default function Home() {
               title: "Craft Coffee",
               description: "Expertly brewed with care.",
               imageSrc: "https://images.pexels.com/photos/34591523/pexels-photo-34591523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "A warm cup of coffee in a white mug placed on a wooden table, creating a cozy atmosphere.",
               button: { text: "Learn More", href: "craft-coffee" }
             },
             {
               title: "Baked Treats",
               description: "Freshly baked daily.",
               imageSrc: "https://images.pexels.com/photos/1649282/pexels-photo-1649282.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "A warm setting with a coffee cup, book, and French press on a table.",
               button: { text: "See Treats", href: "treats" }
             }
           ]}
@@ -132,7 +134,7 @@ export default function Home() {
         />
       </div>
 
-      <div id="product" data-section="product">
+      <div id="product-featured" data-section="product">
         <ProductCardTwo
           products={[
             {
@@ -141,6 +143,7 @@ export default function Home() {
               name: "House Blend",
               price: "$10",
               imageSrc: "https://images.pexels.com/photos/34591523/pexels-photo-34591523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "A warm cup of coffee in a white mug placed on a wooden table, creating a cozy atmosphere.",
               rating: 4,
               reviewCount: "25"
             },
@@ -150,6 +153,7 @@ export default function Home() {
               name: "Specialty Brew",
               price: "$12",
               imageSrc: "https://images.pexels.com/photos/1649282/pexels-photo-1649282.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "A warm setting with a coffee cup, book, and French press on a table.",
               rating: 5,
               reviewCount: "30"
             },
@@ -159,6 +163,7 @@ export default function Home() {
               name: "Dark Roast",
               price: "$11",
               imageSrc: "https://images.pexels.com/photos/34591523/pexels-photo-34591523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "A warm cup of coffee in a white mug placed on a wooden table, creating a cozy atmosphere.",
               rating: 4,
               reviewCount: "20"
             }
